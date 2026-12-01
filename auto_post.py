@@ -85,23 +85,23 @@ def main():
         except Exception as e:
             log(f"Erreur upload: {e}"); browser.close(); return 3
         page.wait_for_timeout(6000)
-        # caption (multi-sélecteurs)
+        # caption: contenteditable + clavier (fiable)
         try:
-            box = None
-            for sel in [("textbox", "Ajoute un titre accrocheur"),
-                        ("textbox", "Ajouter une légende"),
-                        ("textbox", "Description")]:
-                try:
-                    box = page.get_by_role(sel[0], name=sel[1])
-                    if box.count() > 0:
-                        break
-                except Exception:
-                    continue
-            if box is None:
-                box = page.locator("div[contenteditable='true']").first
-            box.click()
-            box.fill(caption)
-            log("Légende appliquée.")
+            eds = page.locator('div[contenteditable="true"]')
+            target = None
+            for i in range(eds.count()):
+                el = eds.nth(i)
+                if el.is_visible():
+                    target = el
+                    break
+            if target is None and eds.count() > 0:
+                target = eds.first
+            target.click()
+            page.wait_for_timeout(400)
+            page.keyboard.insert_text(caption)
+            page.wait_for_timeout(1200)
+            got = target.inner_text()
+            log(f"Légende appliquée ({len(got)} car.) — {'OK' if got.strip() == caption.strip() else 'À vérifier'}")
         except Exception as e:
             log(f"Erreur légende: {e}")
         page.wait_for_timeout(1500)
