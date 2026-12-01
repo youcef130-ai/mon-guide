@@ -1,0 +1,94 @@
+{
+  "slug": "souris-ergonomique",
+  "name": "Souris ergonomique",
+  "icon": "🔌",
+  "tagline": "Réduit la tension du poignet.",
+  "intro": "Comparatif Souris ergonomique 2026 : Réduit la tension du poignet. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "souris-ergonomique-1",
+      "name": "Souris ergonomique Premium",
+      "brand": "Baseus",
+      "price": 20,
+      "price_note": "≈ 20 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "pliable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/souris-ergonomique.jpg",
+      "pros": [
+        "Forme verticale",
+        "Sans fil",
+        "Autonomie longue"
+      ],
+      "cons": [
+        "Prise en main à l'habitude"
+      ],
+      "for_whom": "Réduit la tension du poignet.",
+      "verdict": "Souris ergonomique Premium : Réduit la tension du poignet. pour Réduit la tension du poignet..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Souris+ergonomique+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "souris-ergonomique-2",
+      "name": "Souris ergonomique Compact",
+      "brand": "Aero",
+      "price": 32,
+      "price_note": "≈ 32 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "fixe",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/souris-ergonomique.jpg",
+      "pros": [
+        "Forme verticale",
+        "Sans fil",
+        "Autonomie longue"
+      ],
+      "cons": [
+        "Prise en main à l'habitude"
+      ],
+      "for_whom": "Réduit la tension du poignet.",
+      "verdict": "Souris ergonomique Compact : Réduit la tension du poignet. pour Réduit la tension du poignet..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Souris+ergonomique+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "souris-ergonomique-3",
+      "name": "Souris ergonomique Nomade",
+      "brand": "Nulaxy",
+      "price": 44,
+      "price_note": "≈ 44 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "réglable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/souris-ergonomique.jpg",
+      "pros": [
+        "Forme verticale",
+        "Sans fil",
+        "Autonomie longue"
+      ],
+      "cons": [
+        "Prise en main à l'habitude"
+      ],
+      "for_whom": "Réduit la tension du poignet.",
+      "verdict": "Souris ergonomique Nomade : Réduit la tension du poignet. pour Réduit la tension du poignet..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Souris+ergonomique+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

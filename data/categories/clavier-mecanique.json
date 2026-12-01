@@ -1,0 +1,94 @@
+{
+  "slug": "clavier-mecanique",
+  "name": "Clavier mécanique compact",
+  "icon": "🔌",
+  "tagline": "Frappe précise et gain de place.",
+  "intro": "Comparatif Clavier mécanique compact 2026 : Frappe précise et gain de place. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "clavier-mecanique-1",
+      "name": "Clavier mécanique compact Premium",
+      "brand": "Logi",
+      "price": 50,
+      "price_note": "≈ 50 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "réglable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/clavier-mecanique.jpg",
+      "pros": [
+        "Compact",
+        "Switches au choix",
+        "Sans fil possible"
+      ],
+      "cons": [
+        "Bruit selon switches"
+      ],
+      "for_whom": "Frappe précise et gain de place.",
+      "verdict": "Clavier mécanique compact Premium : Frappe précise et gain de place. pour Frappe précise et gain de place..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Clavier+mécanique+compact+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "clavier-mecanique-2",
+      "name": "Clavier mécanique compact Compact",
+      "brand": "Baseus",
+      "price": 62,
+      "price_note": "≈ 62 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "pliable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/clavier-mecanique.jpg",
+      "pros": [
+        "Compact",
+        "Switches au choix",
+        "Sans fil possible"
+      ],
+      "cons": [
+        "Bruit selon switches"
+      ],
+      "for_whom": "Frappe précise et gain de place.",
+      "verdict": "Clavier mécanique compact Compact : Frappe précise et gain de place. pour Frappe précise et gain de place..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Clavier+mécanique+compact+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "clavier-mecanique-3",
+      "name": "Clavier mécanique compact Nomade",
+      "brand": "Aero",
+      "price": 74,
+      "price_note": "≈ 74 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "fixe",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/clavier-mecanique.jpg",
+      "pros": [
+        "Compact",
+        "Switches au choix",
+        "Sans fil possible"
+      ],
+      "cons": [
+        "Bruit selon switches"
+      ],
+      "for_whom": "Frappe précise et gain de place.",
+      "verdict": "Clavier mécanique compact Nomade : Frappe précise et gain de place. pour Frappe précise et gain de place..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Clavier+mécanique+compact+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

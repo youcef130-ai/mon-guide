@@ -1,0 +1,94 @@
+{
+  "slug": "hub-usb-c",
+  "name": "Hub USB-C multiport",
+  "icon": "🔌",
+  "tagline": "Ajoute HDMI, USB-A et lecteur SD à un laptop fin.",
+  "intro": "Comparatif Hub USB-C multiport 2026 : Ajoute HDMI, USB-A et lecteur SD à un laptop fin. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "hub-usb-c-1",
+      "name": "Hub USB-C multiport Premium",
+      "brand": "Nulaxy",
+      "price": 25,
+      "price_note": "≈ 25 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "réglable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/hub-usb-c.jpg",
+      "pros": [
+        "Plug & play",
+        "HDMI 4K",
+        "Compact"
+      ],
+      "cons": [
+        "Peut chauffer en usage intensif"
+      ],
+      "for_whom": "Ajoute HDMI, USB-A et lecteur SD à un laptop fin.",
+      "verdict": "Hub USB-C multiport Premium : Ajoute HDMI, USB-A et lecteur SD à un laptop fin. pour Ajoute HDMI, USB-A et lecteur SD à un laptop fin..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Hub+USB-C+multiport+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "hub-usb-c-2",
+      "name": "Hub USB-C multiport Compact",
+      "brand": "BoYata",
+      "price": 37,
+      "price_note": "≈ 37 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "pliable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/hub-usb-c.jpg",
+      "pros": [
+        "Plug & play",
+        "HDMI 4K",
+        "Compact"
+      ],
+      "cons": [
+        "Peut chauffer en usage intensif"
+      ],
+      "for_whom": "Ajoute HDMI, USB-A et lecteur SD à un laptop fin.",
+      "verdict": "Hub USB-C multiport Compact : Ajoute HDMI, USB-A et lecteur SD à un laptop fin. pour Ajoute HDMI, USB-A et lecteur SD à un laptop fin..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Hub+USB-C+multiport+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "hub-usb-c-3",
+      "name": "Hub USB-C multiport Nomade",
+      "brand": "Rain",
+      "price": 49,
+      "price_note": "≈ 49 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "fixe",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/hub-usb-c.jpg",
+      "pros": [
+        "Plug & play",
+        "HDMI 4K",
+        "Compact"
+      ],
+      "cons": [
+        "Peut chauffer en usage intensif"
+      ],
+      "for_whom": "Ajoute HDMI, USB-A et lecteur SD à un laptop fin.",
+      "verdict": "Hub USB-C multiport Nomade : Ajoute HDMI, USB-A et lecteur SD à un laptop fin. pour Ajoute HDMI, USB-A et lecteur SD à un laptop fin..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Hub+USB-C+multiport+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

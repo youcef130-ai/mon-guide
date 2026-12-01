@@ -1,0 +1,94 @@
+{
+  "slug": "support-telephone",
+  "name": "Support téléphone de bureau",
+  "icon": "🔌",
+  "tagline": "Garde le téléphone visible et stable.",
+  "intro": "Comparatif Support téléphone de bureau 2026 : Garde le téléphone visible et stable. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "support-telephone-1",
+      "name": "Support téléphone de bureau Premium",
+      "brand": "Baseus",
+      "price": 10,
+      "price_note": "≈ 10 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "pliable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/support-telephone.jpg",
+      "pros": [
+        "Métal",
+        "Réglable",
+        "Antidérapant"
+      ],
+      "cons": [
+        "Pas de charge"
+      ],
+      "for_whom": "Garde le téléphone visible et stable.",
+      "verdict": "Support téléphone de bureau Premium : Garde le téléphone visible et stable. pour Garde le téléphone visible et stable..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Support+téléphone+de+bureau+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "support-telephone-2",
+      "name": "Support téléphone de bureau Compact",
+      "brand": "Aero",
+      "price": 22,
+      "price_note": "≈ 22 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "fixe",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/support-telephone.jpg",
+      "pros": [
+        "Métal",
+        "Réglable",
+        "Antidérapant"
+      ],
+      "cons": [
+        "Pas de charge"
+      ],
+      "for_whom": "Garde le téléphone visible et stable.",
+      "verdict": "Support téléphone de bureau Compact : Garde le téléphone visible et stable. pour Garde le téléphone visible et stable..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Support+téléphone+de+bureau+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "support-telephone-3",
+      "name": "Support téléphone de bureau Nomade",
+      "brand": "Nulaxy",
+      "price": 34,
+      "price_note": "≈ 34 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "réglable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/support-telephone.jpg",
+      "pros": [
+        "Métal",
+        "Réglable",
+        "Antidérapant"
+      ],
+      "cons": [
+        "Pas de charge"
+      ],
+      "for_whom": "Garde le téléphone visible et stable.",
+      "verdict": "Support téléphone de bureau Nomade : Garde le téléphone visible et stable. pour Garde le téléphone visible et stable..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Support+téléphone+de+bureau+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

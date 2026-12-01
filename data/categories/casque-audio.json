@@ -1,0 +1,94 @@
+{
+  "slug": "casque-audio",
+  "name": "Casque audio confortable",
+  "icon": "🔌",
+  "tagline": "Confort longue durée et son clair pour le télétravail.",
+  "intro": "Comparatif Casque audio confortable 2026 : Confort longue durée et son clair pour le télétravail. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "casque-audio-1",
+      "name": "Casque audio confortable Premium",
+      "brand": "Logi",
+      "price": 30,
+      "price_note": "≈ 30 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "réglable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/casque-audio.jpg",
+      "pros": [
+        "Micro intégré",
+        "Léger",
+        "Détachable"
+      ],
+      "cons": [
+        "Filaire"
+      ],
+      "for_whom": "Confort longue durée et son clair pour le télétravail.",
+      "verdict": "Casque audio confortable Premium : Confort longue durée et son clair pour le télétravail. pour Confort longue durée et son clair pour le télétravail..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Casque+audio+confortable+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "casque-audio-2",
+      "name": "Casque audio confortable Compact",
+      "brand": "Baseus",
+      "price": 42,
+      "price_note": "≈ 42 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "pliable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/casque-audio.jpg",
+      "pros": [
+        "Micro intégré",
+        "Léger",
+        "Détachable"
+      ],
+      "cons": [
+        "Filaire"
+      ],
+      "for_whom": "Confort longue durée et son clair pour le télétravail.",
+      "verdict": "Casque audio confortable Compact : Confort longue durée et son clair pour le télétravail. pour Confort longue durée et son clair pour le télétravail..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Casque+audio+confortable+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "casque-audio-3",
+      "name": "Casque audio confortable Nomade",
+      "brand": "Aero",
+      "price": 54,
+      "price_note": "≈ 54 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "fixe",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/casque-audio.jpg",
+      "pros": [
+        "Micro intégré",
+        "Léger",
+        "Détachable"
+      ],
+      "cons": [
+        "Filaire"
+      ],
+      "for_whom": "Confort longue durée et son clair pour le télétravail.",
+      "verdict": "Casque audio confortable Nomade : Confort longue durée et son clair pour le télétravail. pour Confort longue durée et son clair pour le télétravail..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Casque+audio+confortable+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "mini-ventilateur-usb",
+  "name": "Ventilateur USB de bureau",
+  "icon": "🔌",
+  "tagline": "Rafraîchit l'espace de travail.",
+  "intro": "Comparatif Ventilateur USB de bureau 2026 : Rafraîchit l'espace de travail. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "mini-ventilateur-usb-1",
+      "name": "Ventilateur USB de bureau Premium",
+      "brand": "BoYata",
+      "price": 12,
+      "price_note": "≈ 12 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "pliable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/mini-ventilateur-usb.jpg",
+      "pros": [
+        "Silencieux",
+        "Vitesse variable",
+        "USB"
+      ],
+      "cons": [
+        "Puissance modérée"
+      ],
+      "for_whom": "Rafraîchit l'espace de travail.",
+      "verdict": "Ventilateur USB de bureau Premium : Rafraîchit l'espace de travail. pour Rafraîchit l'espace de travail..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Ventilateur+USB+de+bureau+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "mini-ventilateur-usb-2",
+      "name": "Ventilateur USB de bureau Compact",
+      "brand": "Rain",
+      "price": 24,
+      "price_note": "≈ 24 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "fixe",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/mini-ventilateur-usb.jpg",
+      "pros": [
+        "Silencieux",
+        "Vitesse variable",
+        "USB"
+      ],
+      "cons": [
+        "Puissance modérée"
+      ],
+      "for_whom": "Rafraîchit l'espace de travail.",
+      "verdict": "Ventilateur USB de bureau Compact : Rafraîchit l'espace de travail. pour Rafraîchit l'espace de travail..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Ventilateur+USB+de+bureau+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "mini-ventilateur-usb-3",
+      "name": "Ventilateur USB de bureau Nomade",
+      "brand": "Logi",
+      "price": 36,
+      "price_note": "≈ 36 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "réglable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/mini-ventilateur-usb.jpg",
+      "pros": [
+        "Silencieux",
+        "Vitesse variable",
+        "USB"
+      ],
+      "cons": [
+        "Puissance modérée"
+      ],
+      "for_whom": "Rafraîchit l'espace de travail.",
+      "verdict": "Ventilateur USB de bureau Nomade : Rafraîchit l'espace de travail. pour Rafraîchit l'espace de travail..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Ventilateur+USB+de+bureau+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

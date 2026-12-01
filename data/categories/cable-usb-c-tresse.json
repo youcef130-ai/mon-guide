@@ -1,0 +1,94 @@
+{
+  "slug": "cable-usb-c-tresse",
+  "name": "Câble USB-C tressé",
+  "icon": "🔌",
+  "tagline": "Câble solide et charge rapide.",
+  "intro": "Comparatif Câble USB-C tressé 2026 : Câble solide et charge rapide. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "cable-usb-c-tresse-1",
+      "name": "Câble USB-C tressé Premium",
+      "brand": "Aero",
+      "price": 10,
+      "price_note": "≈ 10 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "fixe",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/cable-usb-c-tresse.jpg",
+      "pros": [
+        "Tressé durable",
+        "100W",
+        "Longueur 2m"
+      ],
+      "cons": [
+        "Pas de data ultra-rapide"
+      ],
+      "for_whom": "Câble solide et charge rapide.",
+      "verdict": "Câble USB-C tressé Premium : Câble solide et charge rapide. pour Câble solide et charge rapide..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Câble+USB-C+tressé+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "cable-usb-c-tresse-2",
+      "name": "Câble USB-C tressé Compact",
+      "brand": "Nulaxy",
+      "price": 22,
+      "price_note": "≈ 22 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "réglable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/cable-usb-c-tresse.jpg",
+      "pros": [
+        "Tressé durable",
+        "100W",
+        "Longueur 2m"
+      ],
+      "cons": [
+        "Pas de data ultra-rapide"
+      ],
+      "for_whom": "Câble solide et charge rapide.",
+      "verdict": "Câble USB-C tressé Compact : Câble solide et charge rapide. pour Câble solide et charge rapide..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Câble+USB-C+tressé+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "cable-usb-c-tresse-3",
+      "name": "Câble USB-C tressé Nomade",
+      "brand": "BoYata",
+      "price": 34,
+      "price_note": "≈ 34 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "pliable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/cable-usb-c-tresse.jpg",
+      "pros": [
+        "Tressé durable",
+        "100W",
+        "Longueur 2m"
+      ],
+      "cons": [
+        "Pas de data ultra-rapide"
+      ],
+      "for_whom": "Câble solide et charge rapide.",
+      "verdict": "Câble USB-C tressé Nomade : Câble solide et charge rapide. pour Câble solide et charge rapide..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Câble+USB-C+tressé+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

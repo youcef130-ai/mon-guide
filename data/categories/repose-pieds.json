@@ -1,0 +1,94 @@
+{
+  "slug": "repose-pieds",
+  "name": "Repose-pieds de bureau",
+  "icon": "🔌",
+  "tagline": "Améliore la posture assise.",
+  "intro": "Comparatif Repose-pieds de bureau 2026 : Améliore la posture assise. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "repose-pieds-1",
+      "name": "Repose-pieds de bureau Premium",
+      "brand": "Aero",
+      "price": 20,
+      "price_note": "≈ 20 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "fixe",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/repose-pieds.jpg",
+      "pros": [
+        "Hauteur réglable",
+        "Surface antidérapante",
+        "Massant"
+      ],
+      "cons": [
+        "Encombrant"
+      ],
+      "for_whom": "Améliore la posture assise.",
+      "verdict": "Repose-pieds de bureau Premium : Améliore la posture assise. pour Améliore la posture assise..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Repose-pieds+de+bureau+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "repose-pieds-2",
+      "name": "Repose-pieds de bureau Compact",
+      "brand": "Nulaxy",
+      "price": 32,
+      "price_note": "≈ 32 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "réglable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/repose-pieds.jpg",
+      "pros": [
+        "Hauteur réglable",
+        "Surface antidérapante",
+        "Massant"
+      ],
+      "cons": [
+        "Encombrant"
+      ],
+      "for_whom": "Améliore la posture assise.",
+      "verdict": "Repose-pieds de bureau Compact : Améliore la posture assise. pour Améliore la posture assise..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Repose-pieds+de+bureau+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "repose-pieds-3",
+      "name": "Repose-pieds de bureau Nomade",
+      "brand": "BoYata",
+      "price": 44,
+      "price_note": "≈ 44 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "pliable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/repose-pieds.jpg",
+      "pros": [
+        "Hauteur réglable",
+        "Surface antidérapante",
+        "Massant"
+      ],
+      "cons": [
+        "Encombrant"
+      ],
+      "for_whom": "Améliore la posture assise.",
+      "verdict": "Repose-pieds de bureau Nomade : Améliore la posture assise. pour Améliore la posture assise..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Repose-pieds+de+bureau+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

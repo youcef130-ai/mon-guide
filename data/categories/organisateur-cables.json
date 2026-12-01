@@ -1,0 +1,94 @@
+{
+  "slug": "organisateur-cables",
+  "name": "Organisateur de câbles",
+  "icon": "🔌",
+  "tagline": "Bureau net et câbles accessibles.",
+  "intro": "Comparatif Organisateur de câbles 2026 : Bureau net et câbles accessibles. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "organisateur-cables-1",
+      "name": "Organisateur de câbles Premium",
+      "brand": "Nulaxy",
+      "price": 10,
+      "price_note": "≈ 10 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "réglable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/organisateur-cables.jpg",
+      "pros": [
+        "Plusieurs tailles",
+        "Adhésif",
+        "Réutilisable"
+      ],
+      "cons": [
+        "Adhésif limité"
+      ],
+      "for_whom": "Bureau net et câbles accessibles.",
+      "verdict": "Organisateur de câbles Premium : Bureau net et câbles accessibles. pour Bureau net et câbles accessibles..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Organisateur+de+câbles+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "organisateur-cables-2",
+      "name": "Organisateur de câbles Compact",
+      "brand": "BoYata",
+      "price": 22,
+      "price_note": "≈ 22 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "pliable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/organisateur-cables.jpg",
+      "pros": [
+        "Plusieurs tailles",
+        "Adhésif",
+        "Réutilisable"
+      ],
+      "cons": [
+        "Adhésif limité"
+      ],
+      "for_whom": "Bureau net et câbles accessibles.",
+      "verdict": "Organisateur de câbles Compact : Bureau net et câbles accessibles. pour Bureau net et câbles accessibles..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Organisateur+de+câbles+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "organisateur-cables-3",
+      "name": "Organisateur de câbles Nomade",
+      "brand": "Rain",
+      "price": 34,
+      "price_note": "≈ 34 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "fixe",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/organisateur-cables.jpg",
+      "pros": [
+        "Plusieurs tailles",
+        "Adhésif",
+        "Réutilisable"
+      ],
+      "cons": [
+        "Adhésif limité"
+      ],
+      "for_whom": "Bureau net et câbles accessibles.",
+      "verdict": "Organisateur de câbles Nomade : Bureau net et câbles accessibles. pour Bureau net et câbles accessibles..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Organisateur+de+câbles+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

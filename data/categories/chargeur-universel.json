@@ -1,0 +1,94 @@
+{
+  "slug": "chargeur-universel",
+  "name": "Chargeur universel USB-C",
+  "icon": "🔌",
+  "tagline": "Un seul chargeur pour laptop et téléphone.",
+  "intro": "Comparatif Chargeur universel USB-C 2026 : Un seul chargeur pour laptop et téléphone. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "chargeur-universel-1",
+      "name": "Chargeur universel USB-C Premium",
+      "brand": "BoYata",
+      "price": 25,
+      "price_note": "≈ 25 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "pliable",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/chargeur-universel.jpg",
+      "pros": [
+        "GaN compact",
+        "65W",
+        "Multi-ports"
+      ],
+      "cons": [
+        "Un seul appareil rapide à la fois"
+      ],
+      "for_whom": "Un seul chargeur pour laptop et téléphone.",
+      "verdict": "Chargeur universel USB-C Premium : Un seul chargeur pour laptop et téléphone. pour Un seul chargeur pour laptop et téléphone..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Chargeur+universel+USB-C+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "chargeur-universel-2",
+      "name": "Chargeur universel USB-C Compact",
+      "brand": "Rain",
+      "price": 37,
+      "price_note": "≈ 37 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "fixe",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/chargeur-universel.jpg",
+      "pros": [
+        "GaN compact",
+        "65W",
+        "Multi-ports"
+      ],
+      "cons": [
+        "Un seul appareil rapide à la fois"
+      ],
+      "for_whom": "Un seul chargeur pour laptop et téléphone.",
+      "verdict": "Chargeur universel USB-C Compact : Un seul chargeur pour laptop et téléphone. pour Un seul chargeur pour laptop et téléphone..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Chargeur+universel+USB-C+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "chargeur-universel-3",
+      "name": "Chargeur universel USB-C Nomade",
+      "brand": "Logi",
+      "price": 49,
+      "price_note": "≈ 49 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "réglable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/chargeur-universel.jpg",
+      "pros": [
+        "GaN compact",
+        "65W",
+        "Multi-ports"
+      ],
+      "cons": [
+        "Un seul appareil rapide à la fois"
+      ],
+      "for_whom": "Un seul chargeur pour laptop et téléphone.",
+      "verdict": "Chargeur universel USB-C Nomade : Un seul chargeur pour laptop et téléphone. pour Un seul chargeur pour laptop et téléphone..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Chargeur+universel+USB-C+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

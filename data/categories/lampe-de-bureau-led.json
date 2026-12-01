@@ -1,0 +1,94 @@
+{
+  "slug": "lampe-de-bureau-led",
+  "name": "Lampe de bureau LED",
+  "icon": "🔌",
+  "tagline": "Éclairage sans éblouissement, idéal le soir.",
+  "intro": "Comparatif Lampe de bureau LED 2026 : Éclairage sans éblouissement, idéal le soir. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "lampe-de-bureau-led-1",
+      "name": "Lampe de bureau LED Premium",
+      "brand": "Rain",
+      "price": 15,
+      "price_note": "≈ 15 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "fixe",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/lampe-de-bureau-led.jpg",
+      "pros": [
+        "Intensité variable",
+        "Faible conso",
+        "USB"
+      ],
+      "cons": [
+        "Câble court selon modèle"
+      ],
+      "for_whom": "Éclairage sans éblouissement, idéal le soir.",
+      "verdict": "Lampe de bureau LED Premium : Éclairage sans éblouissement, idéal le soir. pour Éclairage sans éblouissement, idéal le soir..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Lampe+de+bureau+LED+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "lampe-de-bureau-led-2",
+      "name": "Lampe de bureau LED Compact",
+      "brand": "Logi",
+      "price": 27,
+      "price_note": "≈ 27 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "réglable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/lampe-de-bureau-led.jpg",
+      "pros": [
+        "Intensité variable",
+        "Faible conso",
+        "USB"
+      ],
+      "cons": [
+        "Câble court selon modèle"
+      ],
+      "for_whom": "Éclairage sans éblouissement, idéal le soir.",
+      "verdict": "Lampe de bureau LED Compact : Éclairage sans éblouissement, idéal le soir. pour Éclairage sans éblouissement, idéal le soir..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Lampe+de+bureau+LED+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "lampe-de-bureau-led-3",
+      "name": "Lampe de bureau LED Nomade",
+      "brand": "Baseus",
+      "price": 39,
+      "price_note": "≈ 39 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "pliable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/lampe-de-bureau-led.jpg",
+      "pros": [
+        "Intensité variable",
+        "Faible conso",
+        "USB"
+      ],
+      "cons": [
+        "Câble court selon modèle"
+      ],
+      "for_whom": "Éclairage sans éblouissement, idéal le soir.",
+      "verdict": "Lampe de bureau LED Nomade : Éclairage sans éblouissement, idéal le soir. pour Éclairage sans éblouissement, idéal le soir..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Lampe+de+bureau+LED+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}

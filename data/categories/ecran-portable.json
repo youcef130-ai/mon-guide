@@ -1,0 +1,94 @@
+{
+  "slug": "ecran-portable",
+  "name": "Écran portable USB-C",
+  "icon": "🔌",
+  "tagline": "Deuxième écran en déplacement.",
+  "intro": "Comparatif Écran portable USB-C 2026 : Deuxième écran en déplacement. Les meilleurs modèles, prix et avis.",
+  "updated": "2026-12-01",
+  "products": [
+    {
+      "id": "ecran-portable-1",
+      "name": "Écran portable USB-C Premium",
+      "brand": "Rain",
+      "price": 90,
+      "price_note": "≈ 90 € à vérifier",
+      "rating": 8.4,
+      "badge": "Gagnant",
+      "type": "fixe",
+      "weight": 0.6,
+      "height_max": 12,
+      "size_max": 15,
+      "material": "Aluminium",
+      "image": "/assets/ai/ecran-portable.jpg",
+      "pros": [
+        "Fin",
+        "Alimenté par USB-C",
+        "Plug & play"
+      ],
+      "cons": [
+        "Résolution limitée à ce prix"
+      ],
+      "for_whom": "Deuxième écran en déplacement.",
+      "verdict": "Écran portable USB-C Premium : Deuxième écran en déplacement. pour Deuxième écran en déplacement..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Écran+portable+USB-C+Premium&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "ecran-portable-2",
+      "name": "Écran portable USB-C Compact",
+      "brand": "Logi",
+      "price": 102,
+      "price_note": "≈ 102 € à vérifier",
+      "rating": 8.7,
+      "badge": "Meilleur rapport qualité prix",
+      "type": "réglable",
+      "weight": 1.0,
+      "height_max": 16,
+      "size_max": 16,
+      "material": "ABS",
+      "image": "/assets/ai/ecran-portable.jpg",
+      "pros": [
+        "Fin",
+        "Alimenté par USB-C",
+        "Plug & play"
+      ],
+      "cons": [
+        "Résolution limitée à ce prix"
+      ],
+      "for_whom": "Deuxième écran en déplacement.",
+      "verdict": "Écran portable USB-C Compact : Deuxième écran en déplacement. pour Deuxième écran en déplacement..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Écran+portable+USB-C+Compact&tag=leguidesetup2-21"
+      }
+    },
+    {
+      "id": "ecran-portable-3",
+      "name": "Écran portable USB-C Nomade",
+      "brand": "Baseus",
+      "price": 114,
+      "price_note": "≈ 114 € à vérifier",
+      "rating": 9.0,
+      "badge": "Petit budget",
+      "type": "pliable",
+      "weight": 1.4,
+      "height_max": 20,
+      "size_max": 17,
+      "material": "Aluminium",
+      "image": "/assets/ai/ecran-portable.jpg",
+      "pros": [
+        "Fin",
+        "Alimenté par USB-C",
+        "Plug & play"
+      ],
+      "cons": [
+        "Résolution limitée à ce prix"
+      ],
+      "for_whom": "Deuxième écran en déplacement.",
+      "verdict": "Écran portable USB-C Nomade : Deuxième écran en déplacement. pour Deuxième écran en déplacement..",
+      "affiliate": {
+        "amazon": "https://www.amazon.fr/s?k=Écran+portable+USB-C+Nomade&tag=leguidesetup2-21"
+      }
+    }
+  ]
+}
