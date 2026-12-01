@@ -50,6 +50,14 @@ def main():
     post = next_post(q)
     if not post:
         log("Aucun dossier social/post-* trouvé."); return 1
+    # Agent IA: régénère brief + carrousel avant publication
+    try:
+        import run_agent
+        idx = int(post.name.split("-")[1]) - 1
+        log(f"Agent IA: brief + carrousel pour {post.name}…")
+        run_agent.process(idx, make_video=False)
+    except Exception as e:
+        log(f"Agent IA indisponible: {e}")
     imgs = sorted(glob.glob(str(post / "*.png")))
     capf = post / "caption.txt"
     caption = capf.read_text(encoding="utf-8").strip() if capf.exists() else ""
@@ -87,17 +95,21 @@ def main():
         page.wait_for_timeout(6000)
         # caption: contenteditable + clavier (fiable)
         try:
-            eds = page.locator('div[contenteditable="true"]')
             target = None
-            for i in range(eds.count()):
-                el = eds.nth(i)
-                if el.is_visible():
-                    target = el
-                    break
-            if target is None and eds.count() > 0:
-                target = eds.first
+            for _ in range(12):
+                eds = page.locator('div[contenteditable="true"]')
+                for i in range(eds.count()):
+                    el = eds.nth(i)
+                    if el.is_visible():
+                        target = el; break
+                if target: break
+                page.wait_for_timeout(1000)
+            if target is None:
+                raise RuntimeError("aucun éditeur de légende visible")
             target.click()
-            page.wait_for_timeout(400)
+            page.wait_for_timeout(300)
+            page.keyboard.press("Control+A"); page.keyboard.press("Delete")
+            page.wait_for_timeout(200)
             page.keyboard.insert_text(caption)
             page.wait_for_timeout(1200)
             got = target.inner_text()

@@ -37,6 +37,14 @@ def main():
     post = next_post(q)
     if not post:
         log("Aucune vidéo (video.mp4) trouvée."); return 1
+    # Agent IA: régénère brief + carrousel + voix off + vidéo
+    try:
+        import run_agent
+        idx = int(post.name.split("-")[1]) - 1
+        log(f"Agent IA: brief + voix off + vidéo pour {post.name}…")
+        run_agent.process(idx, make_video=True)
+    except Exception as e:
+        log(f"Agent IA indisponible: {e}")
     video = post/"video.mp4"
     capf = post/"caption.txt"
     caption = capf.read_text(encoding="utf-8").strip() if capf.exists() else ""
