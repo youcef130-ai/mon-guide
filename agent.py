@@ -5,7 +5,7 @@ agent.py — Agent IA autonome pour TikTok (niche setup/télétravail).
 2) Génère la voix off via Gemini TTS.
 3) Assemble la vidéo (slides + voix off) et le carrousel.
 """
-import os, json, base64, subprocess, re
+import os, json, base64, subprocess, re, time
 from pathlib import Path
 import urllib.request
 
@@ -40,12 +40,19 @@ Retourne STRICTEMENT un objet JSON valide avec ces clés:
  "human_note": "1 phrase touchante/humaine à afficher à l'écran (max 10 mots)"
 }}"""
 
-def chat_agnes(prompt):
+def chat_agnes(prompt, retries=6):
     body={"model":"agnes-3.0-flash","messages":[{"role":"user","content":prompt}],"temperature":0.9}
-    req=urllib.request.Request(BASE+"/chat/completions",data=json.dumps(body).encode(),
-        headers={"Authorization":"Bearer "+AGNES,"Content-Type":"application/json"})
-    d=json.load(urllib.request.urlopen(req,timeout=60))
-    return d["choices"][0]["message"]["content"]
+    for attempt in range(retries):
+        try:
+            req=urllib.request.Request(BASE+"/chat/completions",data=json.dumps(body).encode(),
+                headers={"Authorization":"Bearer "+AGNES,"Content-Type":"application/json"})
+            d=json.load(urllib.request.urlopen(req,timeout=60))
+            return d["choices"][0]["message"]["content"]
+        except urllib.error.HTTPError as e:
+            if e.code==429 and attempt<retries-1:
+                time.sleep(4*(attempt+1)); continue
+            raise
+    raise RuntimeError("429 persistant")
 
 def generate_brief(name, price, aud):
     txt=chat_agnes(PROMPT.format(name=name,price=price,aud=aud))
@@ -55,21 +62,27 @@ def generate_brief(name, price, aud):
     return json.loads(m.group(0))
 
 # ---------- 2) Voix off (Gemini TTS) ----------
-def tts(text, out_wav):
+def tts(text, out_wav, retries=6):
     body={"contents":[{"parts":[{"text":text}]}],
           "generationConfig":{"responseModalities":["AUDIO"],
           "speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":"Kore"}}}}}
-    req=urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key={GOOGLE}",
-        data=json.dumps(body).encode(),headers={"Content-Type":"application/json"})
-    d=json.load(urllib.request.urlopen(req,timeout=90))
-    data=d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
-    raw=base64.b64decode(data)
-    # PCM 24kHz mono -> WAV
-    import wave
-    with wave.open(str(out_wav),"wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(raw)
-    return out_wav
+    for attempt in range(retries):
+        try:
+            req=urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key={GOOGLE}",
+                data=json.dumps(body).encode(),headers={"Content-Type":"application/json"})
+            d=json.load(urllib.request.urlopen(req,timeout=90))
+            data=d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+            raw=base64.b64decode(data)
+            import wave
+            with wave.open(str(out_wav),"wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(raw)
+            return out_wav
+        except urllib.error.HTTPError as e:
+            if e.code==429 and attempt<retries-1:
+                time.sleep(4*(attempt+1)); continue
+            raise
+    raise RuntimeError("429 TTS")
 
 # ---------- 3) Vidéo ----------
 def build_video(slides, audio, out_mp4, per_slide=None):
