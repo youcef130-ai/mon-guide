@@ -97,7 +97,8 @@ def main():
                 el=eds.nth(i)
                 if el.is_visible(): target=el; break
             if target is None and eds.count()>0: target=eds.first
-            target.click(); pg.wait_for_timeout(400)
+            target.click(); pg.wait_for_timeout(300)
+            pg.keyboard.press("Control+A"); pg.keyboard.press("Delete"); pg.wait_for_timeout(200)
             pg.keyboard.insert_text(caption); pg.wait_for_timeout(1200)
             got=target.inner_text()
             log(f"Légende appliquée ({len(got)} car.) — {'OK' if got.strip()==caption.strip() else 'À vérifier'}")
