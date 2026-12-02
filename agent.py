@@ -24,8 +24,24 @@ def _load_env():
 
 _load_env()
 BASE = os.getenv("OPENAI_BASE_URL", BASE).rstrip("/")
-AGNES = os.getenv("AGNES_API_KEY") or os.getenv("OPENAI_API_KEY", AGNES)
 GOOGLE = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY", GOOGLE)
+FISH = os.getenv("FISH_API_KEY","")
+FISH_VOICES = [os.getenv("FISH_VOICE1"), os.getenv("FISH_VOICE2"), os.getenv("FISH_VOICE3")]
+
+def _load_keys():
+    keys=[]
+    for name in ["AGNES_API_KEY","AGNES_API_KEY2","AGNES_API_KEY3"]:
+        k=os.getenv(name)
+        if k: keys.append(k)
+    if not keys:
+        k=os.getenv("OPENAI_API_KEY")
+        if k: keys.append(k)
+    return keys
+AGNES_KEYS=_load_keys()
+_ki=[0]
+def _key():
+    if not AGNES_KEYS: return ""
+    k=AGNES_KEYS[_ki[0]%len(AGNES_KEYS)]; _ki[0]+=1; return k
 
 # ---------- 1) Brief IA ----------
 PROMPT = """Tu es un créateur TikTok francophone, expert accessoires laptop & télétravail.
@@ -40,17 +56,17 @@ Retourne STRICTEMENT un objet JSON valide avec ces clés:
  "human_note": "1 phrase touchante/humaine à afficher à l'écran (max 10 mots)"
 }}"""
 
-def chat_agnes(prompt, retries=6):
+def chat_agnes(prompt, retries=12):
     body={"model":"agnes-3.0-flash","messages":[{"role":"user","content":prompt}],"temperature":0.9}
     for attempt in range(retries):
         try:
             req=urllib.request.Request(BASE+"/chat/completions",data=json.dumps(body).encode(),
-                headers={"Authorization":"Bearer "+AGNES,"Content-Type":"application/json"})
+                headers={"Authorization":"Bearer "+_key(),"Content-Type":"application/json"})
             d=json.load(urllib.request.urlopen(req,timeout=60))
             return d["choices"][0]["message"]["content"]
         except urllib.error.HTTPError as e:
             if e.code==429 and attempt<retries-1:
-                time.sleep(4*(attempt+1)); continue
+                time.sleep(3*(attempt+1)); continue
             raise
     raise RuntimeError("429 persistant")
 
@@ -62,7 +78,30 @@ def generate_brief(name, price, aud):
     return json.loads(m.group(0))
 
 # ---------- 2) Voix off (Gemini TTS) ----------
-def tts(text, out_wav, retries=6):
+def tts_windows(text, out_wav):
+    ps = str(ROOT/"tts_windows.ps1") if (ROOT/"tts_windows.ps1").exists() else r"C:/Users/PC/affiliate-site/tts_windows.ps1"
+    subprocess.run(["powershell","-ExecutionPolicy","Bypass","-File",ps,"-Text",text,"-Out",str(out_wav)],
+                   check=True, capture_output=True)
+    return out_wav
+
+def tts_fish(text, out_wav, voice_idx=0):
+    body={"text":text,"format":"mp3","mp3_bitrate":128}
+    if FISH_VOICES:
+        vid=FISH_VOICES[voice_idx % len(FISH_VOICES)]
+        if vid: body["reference_id"]=vid
+    req=urllib.request.Request("https://api.fish.audio/v1/tts",data=json.dumps(body).encode(),
+        headers={"Authorization":"Bearer "+FISH,"Content-Type":"application/json"})
+    data=urllib.request.urlopen(req,timeout=90).read()
+    mp3=Path(out_wav).with_suffix(".mp3"); mp3.write_bytes(data)
+    subprocess.run(["ffmpeg","-y","-i",str(mp3),str(out_wav)],check=True,capture_output=True)
+    return out_wav
+
+def tts(text, out_wav, retries=6, voice_idx=0):
+    # 1) Fish Audio (voix alternées) si clé dispo
+    if FISH:
+        try: return tts_fish(text, out_wav, voice_idx)
+        except Exception: pass
+    # 2) Gemini TTS
     body={"contents":[{"parts":[{"text":text}]}],
           "generationConfig":{"responseModalities":["AUDIO"],
           "speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":"Kore"}}}}}
@@ -81,8 +120,11 @@ def tts(text, out_wav, retries=6):
         except urllib.error.HTTPError as e:
             if e.code==429 and attempt<retries-1:
                 time.sleep(4*(attempt+1)); continue
-            raise
-    raise RuntimeError("429 TTS")
+            break
+        except Exception:
+            break
+    # 3) fallback local Windows (quota Gemini épuisé)
+    return tts_windows(text, out_wav)
 
 # ---------- 3) Vidéo ----------
 def build_video(slides, audio, out_mp4, per_slide=None):

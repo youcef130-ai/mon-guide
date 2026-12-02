@@ -8,6 +8,7 @@ import sys, json, subprocess
 from pathlib import Path
 import make_pro_carousel as mpc
 import agent
+import motion
 
 ROOT = Path(__file__).resolve().parent
 SOC = ROOT/"social"
@@ -52,9 +53,9 @@ def process(idx, make_video=True):
     if make_video:
         print(f"[{pid}] voix off…")
         wav = outdir/"voice.wav"
-        agent.tts(brief["script"], wav)
-        print(f"[{pid}] montage vidéo…")
-        ok = agent.build_video(sorted(outdir.glob("*.png")), wav, outdir/"video.mp4")
+        agent.tts(brief["script"], wav, voice_idx=idx)
+        print(f"[{pid}] montage motion…")
+        ok = motion.render(brief, p, wav, outdir/"video.mp4")
         print(f"[{pid}] ✅ {'vidéo OK' if ok else 'échec vidéo'}")
     print(f"[{pid}] ✅ carrousel prêt")
     print(f"    hook: {brief['hook']}")
